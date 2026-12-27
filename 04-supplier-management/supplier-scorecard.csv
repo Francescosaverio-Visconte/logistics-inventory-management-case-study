@@ -1,0 +1,6 @@
+Supplier ID,Supplier Name,On-Time Delivery %,Defect Rate %,Price Score,Responsiveness Score,Lead Time Score,Weighted Score,Weighting
+SUP-01,Northstar Components GmbH,96.0,0.8,82,90,92,92.70,"OTD 30%; Quality 25%; Price 20%; Responsiveness 15%; Lead time 10%"
+SUP-02,Alpine Home Supplies,91.0,1.2,88,82,80,89.90,"OTD 30%; Quality 25%; Price 20%; Responsiveness 15%; Lead time 10%"
+SUP-03,Baltic Distribution,97.5,0.5,76,88,98,92.33,"OTD 30%; Quality 25%; Price 20%; Responsiveness 15%; Lead time 10%"
+SUP-04,Central Trade Logistics,88.0,1.8,93,78,72,88.45,"OTD 30%; Quality 25%; Price 20%; Responsiveness 15%; Lead time 10%"
+SUP-05,Iberia Consumer Goods,94.0,0.9,85,91,86,92.23,"OTD 30%; Quality 25%; Price 20%; Responsiveness 15%; Lead time 10%"
