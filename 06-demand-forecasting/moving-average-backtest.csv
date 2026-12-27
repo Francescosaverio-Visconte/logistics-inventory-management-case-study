@@ -1,0 +1,31 @@
+SKU,Product,Forecast_Month,Actual_Units,Forecast_Units,Error_Forecast_Minus_Actual,Absolute_Error_Units,Absolute_Percentage_Error
+SKU-001,LED Desk Lamp,Oct,395,399,4,4,1.01
+SKU-001,LED Desk Lamp,Nov,418,394,-24,24,5.74
+SKU-001,LED Desk Lamp,Dec,448,400.33,-47.67,47.67,10.64
+SKU-002,Plastic Storage Box,Oct,520,546,26,26,5
+SKU-002,Plastic Storage Box,Nov,510,532,22,22,4.31
+SKU-002,Plastic Storage Box,Dec,468,520,52,52,11.11
+SKU-003,Cordless Drill 18V,Oct,125,132.67,7.67,7.67,6.13
+SKU-003,Cordless Drill 18V,Nov,122,128.33,6.33,6.33,5.19
+SKU-003,Cordless Drill 18V,Dec,115,125,10,10,8.7
+SKU-004,Garden Hose 20m,Oct,132,196.33,64.33,64.33,48.74
+SKU-004,Garden Hose 20m,Nov,101,168,67,67,66.34
+SKU-004,Garden Hose 20m,Dec,85,134.33,49.33,49.33,58.04
+SKU-005,Stainless Steel Bottle,Oct,478,481.33,3.33,3.33,0.7
+SKU-005,Stainless Steel Bottle,Nov,506,476.67,-29.33,29.33,5.8
+SKU-005,Stainless Steel Bottle,Dec,552,484.33,-67.67,67.67,12.26
+SKU-006,Wall Shelf 60cm,Oct,110,111.67,1.67,1.67,1.52
+SKU-006,Wall Shelf 60cm,Nov,108,110.67,2.67,2.67,2.47
+SKU-006,Wall Shelf 60cm,Dec,102,109.33,7.33,7.33,7.19
+SKU-007,LED Outdoor Spotlight,Oct,198,280,82,82,41.41
+SKU-007,LED Outdoor Spotlight,Nov,154,243.33,89.33,89.33,58.01
+SKU-007,LED Outdoor Spotlight,Dec,132,199.33,67.33,67.33,51.01
+SKU-008,Tool Organizer,Oct,260,269.33,9.33,9.33,3.59
+SKU-008,Tool Organizer,Nov,255,265,10,10,3.92
+SKU-008,Tool Organizer,Dec,244,260,16,16,6.56
+SKU-009,Electric Kettle 1.7L,Oct,200,186.33,-13.67,13.67,6.83
+SKU-009,Electric Kettle 1.7L,Nov,218,191.33,-26.67,26.67,12.23
+SKU-009,Electric Kettle 1.7L,Dec,231,202.33,-28.67,28.67,12.41
+SKU-010,Folding Garden Chair,Oct,76,128,52,52,68.42
+SKU-010,Folding Garden Chair,Nov,52,106,54,54,103.85
+SKU-010,Folding Garden Chair,Dec,43,79,36,36,83.72
