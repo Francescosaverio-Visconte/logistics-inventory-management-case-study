@@ -1,0 +1,11 @@
+SKU,Product,Category,Supplier ID,Unit Cost EUR,Current Stock Units,Lead Time Days,Pack Size Units
+SKU-001,LED Desk Lamp,Lighting,SUP-01,14.50,140,12,24
+SKU-002,Plastic Storage Box,Storage,SUP-02,6.80,250,18,30
+SKU-003,Cordless Drill 18V,Power Tools,SUP-03,48.00,75,9,10
+SKU-004,Garden Hose 20m,Garden,SUP-04,19.90,90,21,12
+SKU-005,Stainless Steel Bottle,Kitchen,SUP-05,8.20,210,15,24
+SKU-006,Wall Shelf 60cm,Furniture,SUP-01,22.00,65,12,12
+SKU-007,LED Outdoor Spotlight,Lighting,SUP-03,17.50,60,9,20
+SKU-008,Tool Organizer,Storage,SUP-02,11.40,200,18,20
+SKU-009,Electric Kettle 1.7L,Small Appliances,SUP-05,24.00,80,15,12
+SKU-010,Folding Garden Chair,Garden,SUP-04,29.00,95,21,8
