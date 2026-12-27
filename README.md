@@ -5,7 +5,7 @@
 **Industry:** Logistics & Distribution  
 **Project Type:** Fictional business simulation  
 **Level:** Intermediate  
-**Tools:** Microsoft Excel
+**Tools:** Microsoft Excel, CSV datasets
 
 ## 1. Business Scenario
 
@@ -19,8 +19,8 @@ The objective is to analyze inventory planning processes and develop transparent
 - Estimate safety stock and replenishment quantities.
 - Analyze twelve months of synthetic demand.
 - Evaluate fictional suppliers using a weighted scorecard.
-- Build an operational KPI dashboard.
-- Identify limitations and propose further analyses.
+- Identify inventory risks and operational priorities.
+- Prepare the foundation for demand forecasting and KPI reporting.
 
 ## 3. Simulation Scope
 
@@ -39,7 +39,9 @@ The objective is to analyze inventory planning processes and develop transparent
 | `02-dataset/inventory-master.csv` | Product, stock, cost and lead-time inputs |
 | `02-dataset/supplier-data.csv` | Fictional supplier performance inputs |
 | `03-analysis/model-assumptions.md` | Model logic, assumptions and limitations |
-| `03-analysis/initial-inventory-review.md` | Initial inventory and supplier findings |
+| `03-analysis/replenishment-review.csv` | SKU-level safety stock, reorder point and order signals |
+| `03-analysis/initial-inventory-review.md` | Initial inventory findings and interpretation |
+| `04-supplier-management/supplier-scorecard.csv` | Weighted fictional supplier evaluation |
 
 ## 5. Methods
 
