@@ -17,7 +17,8 @@
 - Daily demand standard deviation proxy = sample standard deviation of monthly demand / 30.4.
 - Safety stock = round up [1.65 × daily-demand standard deviation proxy × square root of supplier lead time].
 - Reorder point = round up [average daily demand × lead time + safety stock].
-- Indicative order quantity = round up to a supplier pack multiple the amount required to cover 30 days of average demand plus safety stock, less current stock.
+- Reorder trigger = current stock is less than or equal to the reorder point.
+- Indicative order quantity = for reorder-triggered SKUs only, round up to a supplier pack multiple the amount required to cover 30 days of average demand plus safety stock, less current stock. For SKUs above the reorder point, the suggested order quantity is zero.
 
 ## Important limitations
 
