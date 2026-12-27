@@ -42,6 +42,8 @@ The objective is to analyze inventory planning processes and develop transparent
 | `03-analysis/replenishment-review.csv` | SKU-level safety stock, reorder point and order signals |
 | `03-analysis/initial-inventory-review.md` | Initial inventory findings and interpretation |
 | `04-supplier-management/supplier-scorecard.csv` | Weighted fictional supplier evaluation |
+| `05-abc-analysis/abc-analysis.csv` | Ranked SKUs by annual consumption value and ABC class |
+| `05-abc-analysis/abc-analysis-methodology.md` | ABC calculation rules, thresholds and interpretation |
 
 ## 5. Methods
 
@@ -51,7 +53,9 @@ The objective is to analyze inventory planning processes and develop transparent
 - Weighted supplier scorecard
 - Monthly demand profile and KPI monitoring
 
-**Planned next analyses:** ABC inventory classification, moving-average demand forecasting, forecast-error assessment and inventory-turnover analysis.
+**Completed next analysis:** ABC inventory classification based on annual consumption value. The simulation classifies 7 SKUs as A (79.20% of value), 2 as B (14.48%) and 1 as C (6.33%).
+
+**Planned next analyses:** moving-average demand forecasting, forecast-error assessment and inventory-turnover analysis.
 
 ## 6. Simulation Disclaimer
 
