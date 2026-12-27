@@ -1,0 +1,4 @@
+Month,Actual_Total_Units,Forecast_Total_Units,MAE_Units_per_SKU,MAPE_Percent,WAPE_Percent
+Oct,2494,2730.66,26.4,18.34,10.59
+Nov,2444,2615.33,33.13,26.79,13.56
+Dec,2420,2513.98,38.2,26.16,15.79
