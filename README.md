@@ -3,58 +3,59 @@
 ### Supply Chain Management – Practical Case Study
 
 **Industry:** Logistics & Distribution  
-**Project Type:** Simulated Business Case  
+**Project Type:** Fictional business simulation  
 **Level:** Intermediate  
 **Tools:** Microsoft Excel
 
 ## 1. Business Scenario
 
-This project simulates a European distribution center responsible for managing inventory and supplying retail customers.
-The warehouse faces operational challenges related to inventory levels, stock availability, supplier lead times and procurement efficiency.
-The objective is to analyze inventory management processes and develop data-driven recommendations to improve logistics performance.
+This project simulates a European distribution centre responsible for managing inventory and supplying retail customers. The scenario focuses on inventory levels, stock availability, supplier lead times and procurement efficiency.
+
+The objective is to analyze inventory planning processes and develop transparent, data-driven replenishment recommendations.
 
 ## 2. Project Objectives
 
-- Optimize inventory levels.
-- Reduce stockout risks.
-- Improve demand forecasting.
-- Calculate safety stock and reorder points.
-- Evaluate supplier performance.
-- Monitor logistics KPIs.
+- Review stock positions against calculated reorder points.
+- Estimate safety stock and replenishment quantities.
+- Analyze twelve months of synthetic demand.
+- Evaluate fictional suppliers using a weighted scorecard.
+- Build an operational KPI dashboard.
+- Identify limitations and propose further analyses.
 
-## 3. Project Scope
+## 3. Simulation Scope
 
+- 1 fictional distribution centre.
 - 10 Stock Keeping Units (SKUs).
-- 5 Fictional suppliers.
-- 12 months of demand history.
-- Inventory management and replenishment.
-- Supplier performance evaluation.
+- 5 fictional suppliers.
+- 12 months of synthetic demand history.
+- Inventory management and replenishment planning.
 
-## 4. Methodologies
+## 4. Repository Contents
 
-- ABC Inventory Classification
-- Moving Average Forecasting
-- Safety Stock Calculation
-- Reorder Point Analysis
-- Supplier Scorecard
-- Inventory Turnover Analysis
-
-## 5. Deliverables
-
-| Deliverable | Description |
+| Folder / File | Purpose |
 |---|---|
-| Inventory Dataset | Product and stock information |
-| ABC Analysis | Inventory classification |
-| Demand Forecast | Demand projections |
-| Safety Stock | Buffer stock calculation |
-| Reorder Point | Replenishment thresholds |
-| Supplier Scorecard | Supplier evaluation |
-| KPI Dashboard | Logistics performance |
+| `01-business-case/project-overview.md` | Scenario, scope and analysis questions |
+| `02-dataset/demand-history.csv` | Synthetic monthly demand by SKU |
+| `02-dataset/inventory-master.csv` | Product, stock, cost and lead-time inputs |
+| `02-dataset/supplier-data.csv` | Fictional supplier performance inputs |
+| `03-analysis/model-assumptions.md` | Model logic, assumptions and limitations |
+| `03-analysis/initial-inventory-review.md` | Initial inventory and supplier findings |
 
-## 6. Disclaimer
+## 5. Methods
 
-This is an independently developed fictional business simulation. All companies, suppliers, products and operational data are illustrative and created exclusively for educational and professional portfolio purposes.
+- Inventory position and reorder-point review
+- Safety stock calculation
+- Pack-size-aware replenishment quantity
+- Weighted supplier scorecard
+- Monthly demand profile and KPI monitoring
+
+**Planned next analyses:** ABC inventory classification, moving-average demand forecasting, forecast-error assessment and inventory-turnover analysis.
+
+## 6. Simulation Disclaimer
+
+This is an independently developed fictional business simulation. All companies, suppliers, products, stock levels, unit costs, lead times, performance scores and demand figures are synthetic and created exclusively for educational and portfolio purposes. No confidential employer or client data is used.
 
 ---
 
-**Author:** Francesco Saverio Visconte
+**Author:** Francesco Saverio Visconte  
+**Focus:** Supply Chain Management | Logistics | Operations
