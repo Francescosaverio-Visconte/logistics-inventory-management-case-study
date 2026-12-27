@@ -1,0 +1,6 @@
+Supplier ID,Supplier Name,Country,Average Lead Time Days,On-Time Delivery Percent,Defect Rate Percent,Price Score 0-100,Responsiveness Score 0-100,Lead Time Score 0-100
+SUP-01,Northstar Components GmbH,Germany,12,96.0,0.8,82,90,92
+SUP-02,Alpine Home Supplies,Austria,18,91.0,1.2,88,82,80
+SUP-03,Baltic Distribution,Lithuania,9,97.5,0.5,76,88,98
+SUP-04,Central Trade Logistics,Poland,21,88.0,1.8,93,78,72
+SUP-05,Iberia Consumer Goods,Spain,15,94.0,0.9,85,91,86
