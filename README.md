@@ -1,4 +1,4 @@
-# Logistics & Inventory Management Case Study 
+# Logistics & Inventory Management - Case Study 
 
 ### Supply Chain Management – Practical Case Study
 
