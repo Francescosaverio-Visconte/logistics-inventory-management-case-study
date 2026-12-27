@@ -4,7 +4,6 @@
 
 **Industry:** Logistics & Distribution  
 **Project Type:** Fictional business simulation  
-**Level:** Intermediate  
 **Tools:** Microsoft Excel, CSV datasets
 
 ## 1. Business Scenario
