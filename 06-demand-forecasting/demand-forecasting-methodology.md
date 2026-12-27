@@ -54,14 +54,4 @@ The three-month moving average provides a transparent baseline, but the backtest
 
 The overall MAPE is influenced by low-volume SKUs, while WAPE better reflects aggregate unit error relative to total demand. Both should be reported rather than relying on one metric alone.
 
-## Limitations and next steps
-
-1. Only twelve months of synthetic observations are available. This is too little history to establish robust seasonal patterns.
-2. A three-month moving average smooths short-term variation but lags changes in trend and seasonality.
-3. The exercise uses monthly total demand and assumes the previous three months are representative of the next month.
-4. The model does not incorporate promotions, price changes, holidays, stockouts, one-off events or known customer orders.
-5. The backtest covers only October–December. Results may not generalize to other periods.
-6. Compare the SMA against a naïve forecast and a seasonal-naïve forecast before selecting an operational method.
-7. For stronger validation, use more historical observations and rolling-origin backtesting across multiple forecast windows.
-
 All data and results are synthetic and intended for portfolio demonstration only.
