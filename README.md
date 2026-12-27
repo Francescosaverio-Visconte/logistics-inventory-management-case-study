@@ -44,6 +44,11 @@ The objective is to analyze inventory planning processes and develop transparent
 | `04-supplier-management/supplier-scorecard.csv` | Weighted fictional supplier evaluation |
 | `05-abc-analysis/abc-analysis.csv` | Ranked SKUs by annual consumption value and ABC class |
 | `05-abc-analysis/abc-analysis-methodology.md` | ABC calculation rules, thresholds and interpretation |
+| `06-demand-forecasting/moving-average-backtest.csv` | 30 SKU-month forecasts and actuals for October–December |
+| `06-demand-forecasting/next-month-forecast.csv` | Next-January forecast by SKU using the latest three months |
+| `06-demand-forecasting/backtest-monthly-summary.csv` | Monthly forecast accuracy metrics |
+| `06-demand-forecasting/demand-forecasting-methodology.md` | Three-month moving average method, validation and limitations |
+| `06-demand-forecasting/results-summary.md` | Forecast outputs and interpretation |
 
 ## 5. Methods
 
@@ -55,7 +60,9 @@ The objective is to analyze inventory planning processes and develop transparent
 
 **Completed next analysis:** ABC inventory classification based on annual consumption value. The simulation classifies 7 SKUs as A (79.20% of value), 2 as B (14.48%) and 1 as C (6.33%).
 
-**Planned next analyses:** moving-average demand forecasting, forecast-error assessment and inventory-turnover analysis.
+**Completed next analysis:** a three-month moving-average forecast by SKU, with a rolling October–December backtest. The backtest reports MAE of 32.58 units per SKU-month, MAPE of 23.76% and WAPE of 13.28%. The next-January forecast totals approximately 2,453 units. The results show forecast lag on several seasonal products, so this is a baseline method rather than a production-ready recommendation.
+
+**Planned next analyses:** compare the moving average with naïve and seasonal-naïve benchmarks, then develop inventory-turnover analysis and an expanded KPI dashboard.
 
 ## 6. Simulation Disclaimer
 
