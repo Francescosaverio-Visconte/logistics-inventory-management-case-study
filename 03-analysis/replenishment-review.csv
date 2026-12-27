@@ -1,0 +1,11 @@
+SKU,Product,Annual Demand Units,Average Daily Demand Units,Lead Time Days,Safety Stock Units,Reorder Point Units,Current Stock Units,Reorder Trigger,Indicative Order Quantity Units
+SKU-001,LED Desk Lamp,4674,12.81,12,6,160,140,YES,264
+SKU-002,Plastic Storage Box,6266,17.17,18,7,317,250,YES,300
+SKU-003,Cordless Drill 18V,1486,4.07,9,2,39,75,NO,0
+SKU-004,Garden Hose 20m,1772,4.86,21,13,115,90,YES,72
+SKU-005,Stainless Steel Bottle,5662,15.51,15,8,241,210,YES,264
+SKU-006,Wall Shelf 60cm,1319,3.61,12,1,45,65,NO,0
+SKU-007,LED Outdoor Spotlight,2585,7.08,9,11,75,60,YES,180
+SKU-008,Tool Organizer,3134,8.59,18,3,158,200,NO,0
+SKU-009,Electric Kettle 1.7L,2259,6.19,15,5,98,80,YES,120
+SKU-010,Folding Garden Chair,1074,2.94,21,10,72,95,NO,0
